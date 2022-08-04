@@ -3,6 +3,7 @@
 ## Database Schema Design
 
 `<insert database schema design here>`
+![](https://dbdiagram.io/d/62eb3eaef31da965e878d41b)
 
 ## API Documentation
 
