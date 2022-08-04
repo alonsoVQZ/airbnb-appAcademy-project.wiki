@@ -2,8 +2,6 @@
 
 ## Database Schema Design
 
-`<insert database schema design here>`
-
 [![image](https://user-images.githubusercontent.com/94940188/182761970-cee786b9-e3c3-44e9-a169-9467ec7f401b.png)](https://dbdiagram.io/d/62eb3eaef31da965e878d41b)
 
 
