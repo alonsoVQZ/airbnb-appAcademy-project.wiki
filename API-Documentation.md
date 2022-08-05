@@ -279,7 +279,7 @@ Returns all the spots owned (created) by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/account/spots/
+  * URL: /api/account/spots
   * Body: none
 
 * Successful Response
@@ -455,7 +455,7 @@ Create and return a new image for a spot specified by id.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: POST
-  * URL: /api/image/spots/:postId/
+  * URL: /api/images/spots/:postId/
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -501,7 +501,7 @@ Updates and returns an existing spot.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: PUT
-  * URL: /api/spots/:spotsId
+  * URL: /api/spots/:spotId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -589,7 +589,7 @@ Deletes an existing spot.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/spots/:spotsId
+  * URL: /api/spots/:spotId
   * Body: none
 
 * Successful Response
