@@ -80,7 +80,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/account/singin
+  * URL: /api/accounts/singin
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -147,7 +147,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/account/singup
+  * URL: /api/accounts/singup
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -380,7 +380,7 @@ Creates and returns a new spot.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/spots/:spotId
+  * URL: /api/spots
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -455,7 +455,7 @@ Create and return a new image for a spot specified by id.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: POST
-  * URL: /api/images/spots/:postId/
+  * URL: /api/spots/:postId/images
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -821,7 +821,7 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: /api/images/reviews/:reviewId
+  * URL: /api/reviews/:reviewId/images
   * Headers:
     * Content-Type: application/json
   * Body:
