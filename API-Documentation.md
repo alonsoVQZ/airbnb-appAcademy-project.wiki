@@ -2,7 +2,7 @@
 
 ## Database Schema Design
 
-[![image](https://user-images.githubusercontent.com/94940188/182761970-cee786b9-e3c3-44e9-a169-9467ec7f401b.png)](https://dbdiagram.io/d/62eb3eaef31da965e878d41b)
+[![image](![image](https://user-images.githubusercontent.com/94940188/182998624-72a3407e-b6ee-4246-bc90-c125f98d5ab8.png))](https://dbdiagram.io/d/62eb3eaef31da965e878d41b)
 
 
 ## API Documentation
