@@ -80,7 +80,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/accounts/singin
+  * URL: /api/users/singin
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -147,7 +147,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/accounts/singup
+  * URL: /api/users/singup
   * Headers:
     * Content-Type: application/json
   * Body:
